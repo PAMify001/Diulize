@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+output/
+coherent-clinical-data-csv/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
